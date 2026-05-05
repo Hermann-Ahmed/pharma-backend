@@ -12,6 +12,7 @@ import java.time.LocalDateTime;
 import java.util.HashMap;
 import java.util.Map;
 
+
 /**
  * Service pour les statistiques du tableau de bord.
  * Agrège les données depuis plusieurs repositories.
@@ -69,9 +70,11 @@ public class DashboardService {
 
         // Nombre total de ventes
         stats.put("totalVentes", venteRepository.count());
+        
 
         return stats;
     }
+
 }
 
 
